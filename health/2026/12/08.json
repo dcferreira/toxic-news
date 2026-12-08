@@ -6,8 +6,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 678968,
-    "headlines": 42,
+    "body_bytes": 694360,
+    "headlines": 44,
     "expected": 47,
     "verdict": "ok"
   },
@@ -18,8 +18,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 816249,
-    "headlines": 176,
+    "body_bytes": 813749,
+    "headlines": 180,
     "expected": 180,
     "verdict": "ok"
   },
@@ -30,7 +30,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 391255,
+    "body_bytes": 403042,
     "headlines": 43,
     "expected": 50,
     "verdict": "ok"
@@ -42,7 +42,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 5141,
+    "body_bytes": 5138,
     "headlines": 0,
     "expected": 73,
     "verdict": "other"
@@ -66,7 +66,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1779025,
+    "body_bytes": 1723692,
     "headlines": 33,
     "expected": 38,
     "verdict": "ok"
@@ -78,7 +78,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 5105,
+    "body_bytes": 5101,
     "headlines": 0,
     "expected": 45,
     "verdict": "other"
@@ -90,8 +90,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1317134,
-    "headlines": 52,
+    "body_bytes": 1373721,
+    "headlines": 54,
     "expected": 67,
     "verdict": "ok"
   },
@@ -102,7 +102,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1165048,
+    "body_bytes": 1172159,
     "headlines": 61,
     "expected": 75,
     "verdict": "ok"
@@ -114,7 +114,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 5096,
+    "body_bytes": 5089,
     "headlines": 0,
     "expected": 28,
     "verdict": "other"
@@ -138,8 +138,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1288372,
-    "headlines": 98,
+    "body_bytes": 1280887,
+    "headlines": 101,
     "expected": 97,
     "verdict": "ok"
   },
@@ -150,8 +150,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1473032,
-    "headlines": 116,
+    "body_bytes": 1573131,
+    "headlines": 121,
     "expected": 92,
     "verdict": "ok"
   },
@@ -162,7 +162,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 6516,
+    "body_bytes": 6518,
     "headlines": 0,
     "expected": 39,
     "verdict": "other"
@@ -186,7 +186,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 275170,
+    "body_bytes": 275428,
     "headlines": 55,
     "expected": 62,
     "verdict": "ok"
