@@ -6,8 +6,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 670761,
-    "headlines": 39,
+    "body_bytes": 689818,
+    "headlines": 42,
     "expected": 47,
     "verdict": "ok"
   },
@@ -18,8 +18,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 825033,
-    "headlines": 182,
+    "body_bytes": 820348,
+    "headlines": 179,
     "expected": 180,
     "verdict": "ok"
   },
@@ -30,7 +30,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 397704,
+    "body_bytes": 396535,
     "headlines": 42,
     "expected": 50,
     "verdict": "ok"
@@ -42,7 +42,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 5133,
+    "body_bytes": 5159,
     "headlines": 0,
     "expected": 73,
     "verdict": "other"
@@ -66,7 +66,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1883754,
+    "body_bytes": 1736591,
     "headlines": 32,
     "expected": 38,
     "verdict": "ok"
@@ -78,7 +78,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 5113,
+    "body_bytes": 5124,
     "headlines": 0,
     "expected": 45,
     "verdict": "other"
@@ -90,8 +90,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1345078,
-    "headlines": 54,
+    "body_bytes": 1412665,
+    "headlines": 56,
     "expected": 67,
     "verdict": "ok"
   },
@@ -102,7 +102,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1172915,
+    "body_bytes": 1143400,
     "headlines": 61,
     "expected": 75,
     "verdict": "ok"
@@ -110,14 +110,14 @@
   {
     "newspaper": "One America News Network (OAN)",
     "url": "https://www.oann.com",
-    "status": 200,
+    "status": 403,
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 168452,
-    "headlines": 22,
+    "body_bytes": 5115,
+    "headlines": 0,
     "expected": 28,
-    "verdict": "ok"
+    "verdict": "other"
   },
   {
     "newspaper": "Reuters",
@@ -138,8 +138,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1278538,
-    "headlines": 95,
+    "body_bytes": 1276300,
+    "headlines": 97,
     "expected": 97,
     "verdict": "ok"
   },
@@ -150,8 +150,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 1356406,
-    "headlines": 114,
+    "body_bytes": 1460072,
+    "headlines": 112,
     "expected": 92,
     "verdict": "ok"
   },
@@ -162,7 +162,7 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 6514,
+    "body_bytes": 6520,
     "headlines": 0,
     "expected": 39,
     "verdict": "other"
@@ -186,8 +186,8 @@
     "fetch_error": null,
     "parse_error": null,
     "score_error": null,
-    "body_bytes": 275376,
-    "headlines": 54,
+    "body_bytes": 261278,
+    "headlines": 52,
     "expected": 62,
     "verdict": "ok"
   },
